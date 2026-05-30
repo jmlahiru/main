@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Lahiru Microbial Dynamic Lab",
+  "description": "A professional biotechnology analytical platform for calculating bacterial dynamic parameters, growth kinetics, substrate utilization, antibiotic response, and statistical modeling. Includes ready-to-deploy cPanel PHP and Python Flask WSGI export engines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
