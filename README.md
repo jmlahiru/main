@@ -1,20 +1,34 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Lahiru Microbial Dynamic Lab
 
-# Run and deploy your AI Studio app
+A React and TypeScript research software prototype for microbiology and biotechnology data analysis. The application brings together numerical modeling, interactive charts, project storage, and export templates.
 
-This contains everything you need to run your app locally.
+## Implemented numerical tools
 
-View your app in AI Studio: https://ai.studio/apps/3ff33ede-1777-47e1-8d02-158ace715e1c
+- Growth kinetics using time and observation data
+- Monod substrate utilization modeling
+- Descriptive statistics and one-way analysis of variance (ANOVA)
+- Relative gene expression calculations using ΔΔCt
 
-## Run Locally
+The broader interface also includes modules for biofilm dynamics, antibiotic response, respiration, population interaction, motility, and quorum sensing. Consult each module's interface and implementation for the calculations available.
 
-**Prerequisites:**  Node.js
+## Run locally
 
+Use Node.js and npm:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```sh
+npm ci
+npm run dev
+```
+
+Open the local URL printed by Vite. Use `npm run build` to compile the web application or `npm run lint` for the TypeScript check.
+
+The project stores local sessions and saved projects in the browser and includes ZIP export templates for PHP and Python Flask deployment. Review the exported configuration and security-related example code before using any template in a deployed environment.
+
+## Source layout
+
+- `src/App.tsx` – workbench interface
+- `src/mathSolver.ts` – numerical methods
+- `src/data.ts` – module and guide definitions
+- `src/phpCodebase.ts` and `src/pythonCodebase.ts` – export templates
+
+The repository is a development snapshot. Validate numerical outputs against appropriate experimental reference datasets before using them in research.
